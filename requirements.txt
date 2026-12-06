@@ -2,3 +2,8 @@ pandas
 numpy
 matplotlib
 ipykernel
+requests
+beautifulsoup4
+seaborn
+scikit-learn
+scipy
